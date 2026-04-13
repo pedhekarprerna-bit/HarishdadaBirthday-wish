@@ -1,0 +1,120 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GET SCHWIFTY BIRTHDAY</title>
+    <style>
+        :root {
+            --portal-green: #97ce4c;
+            --rick-blue: #00b5cc;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+            color: var(--portal-green);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* The Crazy Rotating Portal */
+        .portal-container {
+            position: relative;
+            width: 280px;
+            height: 280px;
+            margin-bottom: 20px;
+        }
+
+        .portal {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: repeating-conic-gradient(from 0deg, #97ce4c 0deg 30deg, #4a7c2c 30deg 60deg);
+            border-radius: 50%;
+            animation: portal-spin 2s linear infinite;
+            box-shadow: 0 0 60px var(--portal-green), inset 0 0 40px #000;
+            opacity: 0.8;
+        }
+
+        /* Rick Floating in the Portal */
+        .rick-head {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 180px;
+            transform: translate(-50%, -50%);
+            z-index: 2;
+            animation: rick-float 3s ease-in-out infinite;
+        }
+
+        @keyframes portal-spin {
+            100% { transform: rotate(360deg) scale(1.1); }
+        }
+
+        @keyframes rick-float {
+            0%, 100% { transform: translate(-50%, -60%) rotate(-5deg); }
+            50% { transform: translate(-50%, -40%) rotate(5deg); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 10px 0;
+            color: var(--rick-blue);
+            text-shadow: 3px 3px 0px var(--portal-green);
+            animation: shake 0.5s infinite;
+        }
+
+        .message {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border: 2px solid var(--portal-green);
+            border-radius: 15px;
+            max-width: 85%;
+            box-shadow: 0 0 20px rgba(151, 206, 76, 0.3);
+        }
+
+        .quote {
+            font-size: 1.2rem;
+            color: #fff;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(1px, 1px) rotate(0deg); }
+            20% { transform: translate(-1px, -2px) rotate(-1deg); }
+            40% { transform: translate(-3px, 0px) rotate(1deg); }
+            100% { transform: translate(1px, -1px) rotate(0deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-container">
+        <div class="portal"></div>
+        <img src="https://images.tcdn.com.br/img/img_prod/697730/adesivo_decorativo_geek_rick_and_morty_rick_1173_1_20190520163344.png" class="rick-head" alt="Rick">
+    </div>
+
+    <div class="message">
+        <h1>Wubba Lubba Dub Dub!</h1>
+        <p style="font-size: 1.5rem; color: #fff;">Listen, Bro. I’ve scanned every timeline...</p>
+        <p>You're officially the <strong>Rickest Rick</strong> in this entire multiverse.</p>
+        
+        <div class="quote">
+            "To live is to risk it all... especially on your birthday. Now go get schwifty!"
+        </div>
+    </div>
+
+    <p style="margin-top: 20px; font-size: 0.8rem; opacity: 0.5;">DIMENSION C-137 AUTHENTICATED</p>
+
+</body>
+</html>
